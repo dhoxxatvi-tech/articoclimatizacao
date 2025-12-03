@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ártico Climatizações | Instalação, Manutenção e Limpeza de Ar-Condicionado</title>
+  <meta name="description" content="Ártico Climatizações – Instalação, manutenção e limpeza de ar-condicionado com alto padrão técnico. Conforto, eficiência e economia de energia em Patos de Minas e região." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #004c59;
+      --color-bg-dark: #003640;
+      --color-primary: #00c7ff;
+      --color-primary-soft: rgba(0, 199, 255, 0.15);
+      --color-text: #f5f9fa;
+      --color-text-muted: #c2d4d8;
+      --color-card-bg: #005766;
+      --color-border-soft: rgba(255, 255, 255, 0.08);
+      --max-width: 1160px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --transition-fast: 0.25s ease;
+      --shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top left, #007990 0, #003640 55%, #001b21 100%);
+      color: var(--color-text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout base */
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 4.5rem 0;
+    }
+
+    /* HEADER */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(to bottom, rgba(0, 33, 39, 0.97), rgba(0, 33, 39, 0.85));
+      border-bottom: 1px solid var(--color-border-soft);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-area img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+
+    .logo-text-main {
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 1rem;
+      text-transform: uppercase;
+    }
+
+    .logo-text-sub {
+      font-size: 0.7rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin-top: 0.12rem;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    nav a {
+      font-size: 0.87rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-text-muted);
+      position: relative;
+      padding-bottom: 0.2rem;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--color-primary);
+      border-radius: 999px;
+      transition: width var(--transition-fast);
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .btn-primary,
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.7rem 1.6rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      cursor: pointer;
+      border: none;
+      outline: none;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: radial-gradient(circle at top left, #00d8ff 0, #00a4d1 40%, #008cb3 100%);
+      color: #00181d;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.55);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+      background: radial-gradient(circle at top left, #54e5ff 0, #00c8ff 40%, #00a3d1 100%);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--color-primary);
+      border: 1px solid rgba(0, 199, 255, 0.6);
+    }
+
+    .btn-outline:hover {
+      background: var(--color-primary-soft);
+      border-color: var(--color-primary);
+      color: #e8fbff;
+      transform: translateY(-1px);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 4.5rem 0 4rem;
+      background: radial-gradient(circle at top left, #007c93 0, #00323c 50%, #00151a 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(0, 199, 255, 0.14) 0, transparent 55%),
+        radial-gradient(circle at 90% 80%, rgba(0, 199, 255, 0.1) 0, transparent 55%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 3rem;
+      z-index: 1;
+    }
+
+    .hero-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.28em;
+      font-size: 0.68rem;
+      color: var(--color-primary);
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 4vw, 2.9rem);
+      line-height: 1.13;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title span {
+      color: var(--color-primary);
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      max-width: 34rem;
+      color: var(--color-text-muted);
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2.1rem;
+    }
+
+    .badge {
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(0, 0, 0, 0.22);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--color-text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--color-primary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      align-items: center;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-note {
+      font-size: 0.82rem;
+      color: var(--color-text-muted);
+    }
+
+    .hero-note strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .hero-right {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, rgba(0, 0, 0, 0.65), rgba(0, 105, 123, 0.9));
+      border-radius: 20px;
+      padding: 1.6rem 1.5rem;
+      max-width: 360px;
+      width: 100%;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(0, 199, 255, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(0, 199, 255, 0.19) 0, transparent 55%);
+      opacity: 0.85;
+      pointer-events: none;
+    }
+
+    .hero-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-card-title {
+      font-size: 0.88rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+      color: var(--color-text-muted);
+    }
+
+    .hero-card-main {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-card-main span {
+      color: var(--color-primary);
+    }
+
+    .hero-card-list {
+      list-style: none;
+      margin-bottom: 1.6rem;
+      font-size: 0.87rem;
+      color: var(--color-text-muted);
+    }
+
+    .hero-card-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .hero-card-list li::before {
+      content: "•";
+      color: var(--color-primary);
+      margin-top: 0.05rem;
+    }
+
+    .hero-contact {
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+    }
+
+    .hero-contact strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .hero-contact a {
+      color: var(--color-primary);
+      font-weight: 500;
+    }
+
+    /* SEÇÕES GENÉRICAS */
+
+    .section-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      font-size: 0.72rem;
+      color: var(--color-primary);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+      font-weight: 700;
+    }
+
+    .section-subtitle {
+      font-size: 0.96rem;
+      max-width: 38rem;
+      color: var(--color-text-muted);
+      margin-bottom: 2.5rem;
+    }
+
+    /* SOBRE */
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2.8rem;
+      align-items: center;
+    }
+
+    .about-text p {
+      font-size: 0.98rem;
+      color: var(--color-text-muted);
+      margin-bottom: 1.2rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.8rem;
+      margin-top: 1.2rem;
+    }
+
+    .pill {
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 999px;
+      border: 1px solid var(--color-border-soft);
+      padding: 0.55rem 0.9rem;
+      font-size: 0.82rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .pill span {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--color-primary);
+    }
+
+    .about-card {
+      background: rgba(0, 0, 0, 0.35);
+      border-radius: var(--radius-lg);
+      padding: 1.4rem 1.3rem;
+      border: 1px solid var(--color-border-soft);
+    }
+
+    .about-card h3 {
+      font-size: 0.98rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-card p {
+      font-size: 0.88rem;
+      color: var(--color-text-muted);
+    }
+
+    /* SERVIÇOS */
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+
+    .card {
+      background: var(--color-bg-dark);
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.2rem 1.5rem;
+      border: 1px solid var(--color-border-soft);
+      box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(0, 199, 255, 0.1) 0, transparent 55%);
+      opacity: 0;
+      transition: opacity var(--transition-fast);
+      pointer-events: none;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+      border-color: rgba(0, 199, 255, 0.45);
+      background: #003f4a;
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 13px;
+      background: rgba(0, 199, 255, 0.12);
+      border: 1px solid rgba(0, 199, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      color: var(--color-primary);
+      margin-bottom: 0.9rem;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--color-text-muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .card-list {
+      list-style: none;
+      font-size: 0.84rem;
+      color: var(--color-text-muted);
+    }
+
+    .card-list li {
+      display: flex;
+      gap: 0.4rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .card-list li::before {
+      content: "›";
+      color: var(--color-primary);
+      margin-top: -1px;
+    }
+
+    /* PARA QUEM */
+
+    .list-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .chip {
+      padding: 0.4rem 0.85rem;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--color-border-soft);
+      color: var(--color-text-muted);
+    }
+
+    /* POR QUE NOS ESCOLHER */
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .why-card {
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: var(--radius-md);
+      padding: 1.2rem 1.1rem;
+      border: 1px solid var(--color-border-soft);
+    }
+
+    .why-card h3 {
+      font-size: 0.98rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .why-card p {
+      font-size: 0.86rem;
+      color: var(--color-text-muted);
+    }
+
+    /* DEPOIMENTOS */
+
+    .testimonials {
+      background: radial-gradient(circle at top, #005a6a 0, #00222a 55%, #000f14 100%);
+    }
+
+    .testimonials-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .testimonial-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1rem;
+    }
+
+    .testimonial-card {
+      background: rgba(0, 0, 0, 0.45);
+      border-radius: var(--radius-md);
+      padding: 1.2rem 1.25rem 1.3rem;
+      border: 1px solid var(--color-border-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .testimonial-card::before {
+      content: "“";
+      position: absolute;
+      font-size: 4.5rem;
+      color: rgba(0, 199, 255, 0.08);
+      top: -18px;
+      right: 14px;
+    }
+
+    .testimonial-text {
+      font-size: 0.9rem;
+      color: var(--color-text);
+      margin-bottom: 0.7rem;
+    }
+
+    .testimonial-author {
+      font-size: 0.82rem;
+      color: var(--color-text-muted);
+    }
+
+    .testimonial-author strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* PROJETOS */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    .project-card {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--color-border-soft);
+      display: flex;
+      flex-direction: column;
+      min-height: 210px;
+    }
+
+    .project-body {
+      padding: 1rem 1.1rem 1.1rem;
+    }
+
+    .project-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    .project-meta {
+      font-size: 0.78rem;
+      color: var(--color-text-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .project-body p {
+      font-size: 0.82rem;
+      color: var(--color-text-muted);
+    }
+
+    /* CTA FINAL */
+
+    .cta-section {
+      background: linear-gradient(135deg, #00586a 0, #00252e 60%, #001019 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 0, rgba(0, 199, 255, 0.16) 0, transparent 55%);
+      pointer-events: none;
+    }
+
+    .cta-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cta-inner h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .cta-inner p {
+      font-size: 0.95rem;
+      color: var(--color-text-muted);
+      max-width: 32rem;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    /* CONTATO */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: flex-start;
+    }
+
+    form {
+      background: rgba(0, 0, 0, 0.45);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem 1.4rem 1.7rem;
+      border: 1px solid var(--color-border-soft);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.8rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .form-group {
+      margin-bottom: 0.9rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-bottom: 0.25rem;
+      color: var(--color-text-muted);
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(0, 0, 0, 0.45);
+      color: #ffffff;
+      font-size: 0.86rem;
+      outline: none;
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 1px rgba(0, 199, 255, 0.35);
+      background: rgba(0, 0, 0, 0.65);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-info {
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+    }
+
+    .contact-info strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .contact-info p {
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-info a {
+      color: var(--color-primary);
+      font-weight: 500;
+    }
+
+    .contact-tags {
+      margin-top: 1.3rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .contact-tag {
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--color-border-soft);
+      font-size: 0.78rem;
+      color: var(--color-text-muted);
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--color-border-soft);
+      background: #001116;
+      padding: 1.5rem 0 1.4rem;
+      font-size: 0.8rem;
+      color: var(--color-text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .footer-links a {
+      color: var(--color-text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--color-primary);
+    }
+
+    /* RESPONSIVO */
+
+    @media (max-width: 992px) {
+      nav {
+        display: none;
+      }
+      .header-inner {
+        justify-content: space-between;
+        gap: 0.8rem;
+      }
+      .header-cta {
+        margin-left: auto;
+      }
+      .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-right {
+        justify-content: flex-start;
+      }
+      .about-inner,
+      .testimonials-inner,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .why-grid,
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .hero {
+        padding-top: 3.6rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 3.2rem 0;
+      }
+      .cards-grid,
+      .why-grid,
+      .projects-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .form-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .logo-area img {
+        width: 40px;
+        height: 40px;
+      }
+      .logo-text-main {
+        font-size: 0.9rem;
+      }
+      .logo-text-sub {
+        font-size: 0.62rem;
+        letter-spacing: 0.22em;
+      }
+      .btn-primary,
+      .btn-outline {
+        width: 100%;
+        justify-content: center;
+      }
+      .hero-card {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <div class="logo-area">
+        <!-- Ajuste o caminho do logo abaixo -->
+        <img src="img/logo-artico.png" alt="Logo Ártico Climatizações">
+        <div>
+          <div class="logo-text-main">Ártico</div>
+          <div class="logo-text-sub">Climatizações</div>
+        </div>
+      </div>
+      <nav aria-label="Menu principal">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#contato" class="btn-outline">Contato</a>
+        <a href="#contato" class="btn-primary">Solicitar Orçamento</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <div class="hero-kicker">Climatização profissional</div>
+          <h1 class="hero-title">
+            Conforto, eficiência e ar puro com a <span>Ártico Climatizações</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Instalação, manutenção e limpeza de ar-condicionado com alto padrão técnico, segurança
+            e foco em economia de energia. Atendemos residências, empresas e condomínios em Patos
+            de Minas e região.
+          </p>
+
+          <div class="hero-badges">
+            <div class="badge">
+              <span class="badge-dot"></span>
+              Instalação • Manutenção • Limpeza
+            </div>
+            <div class="badge">
+              <span class="badge-dot"></span>
+              Equipe técnica certificada
+            </div>
+            <div class="badge">
+              <span class="badge-dot"></span>
+              Atendimento rápido e pontual
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <!-- Substitua pelo seu link de WhatsApp -->
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              Falar no WhatsApp
+            </a>
+            <a href="#contato" class="btn-outline">Solicitar orçamento</a>
+          </div>
+          <p class="hero-note">
+            <strong>Atuamos com:</strong> ar-condicionado split, multi-split, cassete, piso-teto e sistemas
+            de climatização para ambientes residenciais e corporativos.
+          </p>
+        </div>
+
+        <div class="hero-right">
+          <aside class="hero-card" aria-label="Informações de contato">
+            <div class="hero-card-inner">
+              <div class="hero-card-title">Atendimento Ártico</div>
+              <div class="hero-card-main">
+                Climatização com foco em <span>segurança, desempenho</span> e <span>economia</span>.
+              </div>
+              <ul class="hero-card-list">
+                <li>Visita técnica para diagnóstico e projeto.</li>
+                <li>Serviço realizado por profissionais especializados.</li>
+                <li>Garantia sobre a instalação e manutenção.</li>
+              </ul>
+              <div class="hero-contact">
+                <p><strong>Telefone:</strong> (34) 0000-0000</p>
+                <p><strong>WhatsApp:</strong> <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">(34) 9 0000-0000</a></p>
+                <p><strong>E-mail:</strong> <a href="mailto:contato@articoclimatizacoes.com">contato@articoclimatizacoes.com</a></p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+      <div class="container about-inner">
+        <div class="about-text">
+          <div class="section-kicker">Quem somos</div>
+          <h2 class="section-title">Excelência em climatização do projeto à manutenção.</h2>
+          <p>
+            A <strong>Ártico Climatizações</strong> nasceu com o propósito de levar conforto térmico e
+            qualidade do ar a ambientes residenciais, comerciais e corporativos, unindo tecnologia,
+            responsabilidade técnica e atendimento humanizado.
+          </p>
+          <p>
+            Nossa atuação é pautada em segurança, eficiência energética e durabilidade dos equipamentos,
+            garantindo que seu sistema de climatização opere no máximo desempenho com o menor consumo
+            possível.
+          </p>
+
+          <div class="about-grid">
+            <div class="pill">
+              <span></span>
+              Técnicos certificados e treinados
+            </div>
+            <div class="pill">
+              <span></span>
+              Instalação com foco em economia de energia
+            </div>
+            <div class="pill">
+              <span></span>
+              Limpeza e higienização profunda
+            </div>
+            <div class="pill">
+              <span></span>
+              Atendimento programado e emergencial
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <article class="about-card">
+            <h3>Por que a Ártico é diferente?</h3>
+            <p>
+              Não fazemos apenas instalação de equipamentos. Entregamos um <strong>sistema de climatização completo</strong>,
+              seguro e dimensionado para o seu ambiente, com:
+            </p>
+            <ul class="card-list" style="margin-top:0.6rem;">
+              <li>Estudo de carga térmica e posicionamento ideal dos aparelhos.</li>
+              <li>Padrão de acabamento que valoriza seu imóvel.</li>
+              <li>Orientações de uso para prolongar a vida útil do equipamento.</li>
+              <li>Planos de manutenção que evitam surpresas e paradas inesperadas.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos">
+      <div class="container">
+        <div class="section-kicker">O que fazemos</div>
+        <h2 class="section-title">Soluções completas em ar-condicionado e climatização.</h2>
+        <p class="section-subtitle">
+          Da instalação à manutenção periódica, cuidamos de todo o ciclo de vida do seu equipamento,
+          garantindo conforto térmico, economia de energia e segurança para você, sua família, clientes e colaboradores.
+        </p>
+
+        <div class="cards-grid" aria-label="Serviços oferecidos">
+          <article class="card">
+            <div class="card-icon">⚙</div>
+            <h3>Instalação de Ar-Condicionado</h3>
+            <p>
+              Instalação técnica de aparelhos split, multi-split, cassete e piso-teto seguindo as melhores práticas
+              do mercado e normas de segurança.
+            </p>
+            <ul class="card-list">
+              <li>Estudo do ambiente e pontos ideais.</li>
+              <li>Passagem de tubulação com acabamento limpo.</li>
+              <li>Testes de funcionamento e vedação.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔧</div>
+            <h3>Manutenção Preventiva e Corretiva</h3>
+            <p>
+              Evite paradas inesperadas e preserve a eficiência do seu equipamento com rotinas de manutenção periódica.
+            </p>
+            <ul class="card-list">
+              <li>Verificação de componentes internos.</li>
+              <li>Ajustes, reapertos e correção de ruídos.</li>
+              <li>Identificação precoce de falhas.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🧼</div>
+            <h3>Limpeza e Higienização Profunda</h3>
+            <p>
+              Remoção de fungos, bactérias e sujeiras acumuladas, contribuindo para um ar mais puro e saudável.
+            </p>
+            <ul class="card-list">
+              <li>Limpeza de filtros, evaporadora e condensadora.</li>
+              <li>Produtos adequados e biossegurança.</li>
+              <li>Indicado para ambientes residenciais e corporativos.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">❄</div>
+            <h3>Recarga de Gás e Ajustes</h3>
+            <p>
+              Verificação de pressão, detecção de vazamentos e recarga de gás refrigerante conforme especificação do fabricante.
+            </p>
+            <ul class="card-list">
+              <li>Equipamentos de medição profissional.</li>
+              <li>Gás dentro das especificações técnicas.</li>
+              <li>Melhor desempenho e menor consumo.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA QUEM ATENDEMOS -->
+    <section>
+      <div class="container">
+        <div class="section-kicker">Para quem é</div>
+        <h2 class="section-title">Atendimento personalizado para cada tipo de ambiente.</h2>
+        <p class="section-subtitle">
+          Cada espaço possui uma necessidade específica de climatização. Estamos preparados para atuar em
+          ambientes de diferentes portes, sempre com o cuidado que seu projeto merece.
+        </p>
+
+        <div class="list-chips">
+          <div class="chip">Residências e apartamentos</div>
+          <div class="chip">Escritórios e salas comerciais</div>
+          <div class="chip">Lojas, clínicas e consultórios</div>
+          <div class="chip">Hotéis e pousadas</div>
+          <div class="chip">Condomínios</div>
+          <div class="chip">Ambientes industriais e salas técnicas</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUE ESCOLHER -->
+    <section>
+      <div class="container">
+        <div class="section-kicker">Diferenciais</div>
+        <h2 class="section-title">Por que escolher a Ártico Climatizações?</h2>
+        <p class="section-subtitle">
+          Muito além de instalar aparelhos, assumimos o compromisso de entregar um sistema eficiente,
+          seguro e confiável, com suporte contínuo e relacionamento transparente.
+        </p>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <h3>Atendimento rápido e pontual</h3>
+            <p>
+              Respeitamos seu tempo e sua agenda, com visitas técnicas e execuções planejadas para
+              interferir o mínimo possível na rotina do ambiente.
+            </p>
+          </article>
+          <article class="why-card">
+            <h3>Equipe técnica qualificada</h3>
+            <p>
+              Profissionais experientes, constantemente atualizados, seguindo normas técnicas e boas práticas
+              de segurança em todas as etapas.
+            </p>
+          </article>
+          <article class="why-card">
+            <h3>Economia e desempenho</h3>
+            <p>
+              Instalação correta pode representar <strong>até 35% de economia</strong> na conta de energia,
+              além de melhor desempenho na climatização.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="testimonials">
+      <div class="container testimonials-inner">
+        <div>
+          <div class="section-kicker">Depoimentos</div>
+          <h2 class="section-title">O que nossos clientes dizem.</h2>
+          <p class="section-subtitle">
+            A melhor prova de qualidade são os resultados percebidos por quem já confia na Ártico.
+            Confira alguns relatos de clientes atendidos.
+          </p>
+        </div>
+
+        <div class="testimonial-list" aria-label="Depoimentos de clientes">
+          <article class="testimonial-card">
+            <p class="testimonial-text">
+              “Serviço excelente! Meu ar-condicionado voltou a gelar como novo. A equipe foi super cuidadosa
+              com o acabamento e deixou tudo limpo.”
+            </p>
+            <div class="testimonial-author">
+              <strong>Carolina M.</strong> – Cliente residencial
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-text">
+              “Atendimento rápido, preço justo e muito profissionalismo. Hoje toda nossa estrutura comercial
+              é climatizada pela Ártico.”
+            </p>
+            <div class="testimonial-author">
+              <strong>Lucas A.</strong> – Proprietário de loja
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p class="testimonial-text">
+              “A Ártico cuida da manutenção dos aparelhos do escritório há mais de 2 anos. Não tivemos mais
+              problemas com vazamentos ou mau cheiro.”
+            </p>
+            <div class="testimonial-author">
+              <strong>Empresa XYZ</strong> – Escritório corporativo
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos">
+      <div class="container">
+        <div class="section-kicker">Projetos</div>
+        <h2 class="section-title">Alguns tipos de projetos que executamos.</h2>
+        <p class="section-subtitle">
+          Todos os projetos são desenvolvidos a partir de uma avaliação técnica detalhada, considerando
+          carga térmica, uso do espaço e infraestrutura disponível.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-body">
+              <div class="project-title">Climatização residencial completa</div>
+              <div class="project-meta">Apartamentos e casas • Split e multi-split</div>
+              <p>
+                Definição dos melhores pontos para instalação, passagem de tubulação com acabamento
+                discreto e orientação de uso para o dia a dia.
+              </p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <div class="project-title">Escritórios e ambientes corporativos</div>
+              <div class="project-meta">Salas comerciais • Coworkings</div>
+              <p>
+                Projetos que consideram tempo de uso, circulação de pessoas e renovação de ar,
+                garantindo conforto térmico em reuniões e atendimento ao público.
+              </p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-body">
+              <div class="project-title">Comércios, clínicas e consultórios</div>
+              <div class="project-meta">Lojas • Clínicas • Consultórios</div>
+              <p>
+                Ambientes que exigem controle de temperatura e qualidade do ar. Realizamos instalação
+                e manutenção com cronograma adaptado ao funcionamento do local.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-section">
+      <div class="container cta-inner">
+        <div>
+          <h2>Vamos climatizar o seu ambiente com tecnologia e segurança?</h2>
+          <p>
+            Clique no botão abaixo, conte-nos sobre seu ambiente e receba uma proposta personalizada
+            da Ártico Climatizações.
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            Falar com um especialista
+          </a>
+          <a href="#contato" class="btn-outline">Solicitar orçamento detalhado</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-kicker">Contato</div>
+          <h2 class="section-title">Solicite seu orçamento.</h2>
+          <p class="section-subtitle">
+            Preencha os dados abaixo e retornaremos com uma proposta alinhada às necessidades
+            do seu ambiente. Se preferir, fale conosco diretamente pelo WhatsApp.
+          </p>
+
+          <form action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+              </div>
+              <div class="form-group">
+                <label for="telefone">Telefone / WhatsApp</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(DDD) 9 0000-0000" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+              </div>
+              <div class="form-group">
+                <label for="cidade">Cidade / Bairro</label>
+                <input type="text" id="cidade" name="cidade" placeholder="Ex.: Patos de Minas – Centro" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="tipo-ambiente">Tipo de ambiente</label>
+              <input type="text" id="tipo-ambiente" name="tipo-ambiente" placeholder="Residencial, loja, escritório, clínica..." required>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Conte brevemente o que você precisa</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Ex.: Instalação de 2 aparelhos split em apartamento, manutenção preventiva em 4 aparelhos, limpeza completa..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="margin-top:0.3rem;">Enviar mensagem</button>
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <p><strong>Telefone:</strong> (34) 0000-0000</p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">(34) 9 0000-0000</a></p>
+          <p><strong>E-mail:</strong> <a href="mailto:contato@articoclimatizacoes.com">contato@articoclimatizacoes.com</a></p>
+          <p><strong>Atendimento:</strong> Segunda a sexta, das 8h às 18h, e sábados das 8h às 12h.</p>
+          <p><strong>Região de atuação:</strong> Patos de Minas e região (MG).</p>
+
+          <div class="contact-tags">
+            <div class="contact-tag">Instalação</div>
+            <div class="contact-tag">Manutenção</div>
+            <div class="contact-tag">Limpeza</div>
+            <div class="contact-tag">Projetos de climatização</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        © <span id="ano-atual"></span> Ártico Climatizações. Todos os direitos reservados.
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+        <a href="#">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  // Atualiza ano automaticamente no rodapé
+  document.getElementById('ano-atual').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
